@@ -1,0 +1,183 @@
+{
+  "company": {
+    "name": "동행환경",
+    "badge": "여성기업",
+    "slogan": "CLEAN · TRUST · PREMIUM",
+    "heroTitle": "깨끗함이\n일상이 됩니다.",
+    "heroDesc": "동행환경은 대한민국 프리미엄 청소 서비스입니다.\n4,800여 고객의 선택, 98%의 만족도가 증명합니다.",
+    "heroImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1800&h=1100&fit=crop&auto=format",
+    "ctaButtonText": "무료 견적 받기",
+    "serviceButtonText": "서비스 보기",
+    "phone": "010-8587-8479",
+    "email": "lyb9916@naver.com",
+    "address": "인천광역시 중구 삿길로43번길 34-2 (도원동)",
+    "companyFull": "(주)동행종합환경 — 여성기업 인증.\n인천 · 수도권 프리미엄 청소 서비스.",
+    "copyright": "© 2024 (주)동행종합환경. 인천광역시 중구 삿길로43번길 34-2 (도원동)"
+  },
+  "nav": {
+    "links": ["서비스", "프로세스", "요금제", "후기"],
+    "ctaButton": "무료 견적"
+  },
+  "stats": [
+    { "value": "12+", "label": "서비스 연혁" },
+    { "value": "4,800+", "label": "만족 고객" },
+    { "value": "98%", "label": "고객 만족도" },
+    { "value": "100%", "label": "보험 · 검증" }
+  ],
+  "brandStrip": {
+    "prefix": "언론이 선택한 프리미엄 청소",
+    "brands": ["조선일보", "중앙일보", "한국경제", "매일경제", "서울신문"]
+  },
+  "services": {
+    "sectionTitle": "OUR SERVICES",
+    "heading": "공간에 맞는\n맞춤 청소 서비스",
+    "description": "가정부터 상업 공간까지, 공간의 특성과 고객의 요구에 맞춰 최적의 청소 솔루션을 제공합니다.",
+    "items": [
+      {
+        "num": "01",
+        "title": "후드청소",
+        "subtitle": "Hood Cleaning",
+        "desc": "주방 후드 내부에 쌓인 기름때와 먼지를 완전히 제거합니다. 화재 예방과 위생 관리를 동시에 해결하는 전문 후드 청소 서비스입니다.",
+        "image": "/hood-cleaning.jpg",
+        "cta": "이 서비스 예약하기"
+      },
+      {
+        "num": "02",
+        "title": "특수청소",
+        "subtitle": "Special Cleaning",
+        "desc": "일반 청소로 해결하기 어려운 공간을 전문 장비와 약품으로 처리합니다. 줄눈, 몰딩, 바닥 코팅, 유리 등 세밀한 특수 작업을 수행합니다.",
+        "image": "/special.jpg",
+        "cta": "이 서비스 예약하기"
+      },
+      {
+        "num": "03",
+        "title": "에어컨청소",
+        "subtitle": "Air Conditioner Cleaning",
+        "desc": "에어컨 내부의 곰팡이, 세균, 먼지를 완벽하게 제거합니다. 냉방 효율을 높이고 쾌적하고 건강한 실내 환경을 만들어 드립니다.",
+        "image": "/aircon.jpg",
+        "cta": "이 서비스 예약하기"
+      },
+      {
+        "num": "04",
+        "title": "학교 청소",
+        "subtitle": "School Cleaning",
+        "desc": "교실, 복도, 화장실, 급식실 등 학교 전 시설을 위생적으로 관리합니다. 아이들이 건강하고 안전한 환경에서 생활할 수 있도록 철저히 청소합니다.",
+        "image": "/school.jpg",
+        "cta": "이 서비스 예약하기"
+      }
+    ]
+  },
+  "process": {
+    "sectionTitle": "HOW IT WORKS",
+    "heading": "간단하고 빠른 예약,\n완벽한 청소 결과",
+    "steps": [
+      { "num": "01", "title": "온라인 예약", "desc": "원하는 서비스와 날짜를 선택하면 2분 안에 예약이 완료됩니다." },
+      { "num": "02", "title": "전문가 방문", "desc": "검증된 청소 전문가가 정시에 도착해 프리미엄 용품으로 청소를 진행합니다." },
+      { "num": "03", "title": "만족 보장", "desc": "청소 후 불만족스러운 부분이 있다면 24시간 이내 무상으로 재청소해 드립니다." }
+    ]
+  },
+  "feature": {
+    "sectionTitle": "WHY MALEUM",
+    "heading": "청소를 넘어\n공간을 책임집니다.",
+    "image": "/hood-cleaning.jpg",
+    "imageAlt": "완벽하게 청소된 주방",
+    "statValue": "98%",
+    "statLabel": "고객 만족도",
+    "items": [
+      { "title": "전문가 검증 시스템", "desc": "모든 청소 전문가는 신원 조회, 청소 기술 테스트, 고객 응대 교육을 거쳐 엄선됩니다." },
+      { "title": "친환경 인증 제품", "desc": "아이와 반려동물에게 안전한 KC 인증 친환경 제품만을 사용합니다." },
+      { "title": "동행환경 만족 보장제", "desc": "청소 완료 후 24시간 이내 불만족 시 무상으로 재청소해 드립니다. 조건 없이." },
+      { "title": "유연한 일정 관리", "desc": "1회성, 주 1회, 격주, 월 1회 등 고객의 라이프스타일에 맞게 설정 가능합니다." }
+    ]
+  },
+  "testimonials": {
+    "sectionTitle": "CLIENT REVIEWS",
+    "heading": "고객의 말이\n동행환경을 증명합니다.",
+    "items": [
+      {
+        "name": "김지연",
+        "role": "식당 운영자, 인천",
+        "rating": 5,
+        "quote": "후드청소를 맡겼는데 기름때가 완전히 제거됐습니다. 냄새도 없어지고 화재 걱정도 덜었어요. 정기적으로 이용할 예정입니다.",
+        "avatar": "photo-1494790108377-be9c29b29330"
+      },
+      {
+        "name": "박성민",
+        "role": "초등학교 행정실장, 인천",
+        "rating": 5,
+        "quote": "학교 청소를 맡긴 이후 교실과 화장실이 눈에 띄게 달라졌습니다. 아이들도 환경이 깨끗해졌다고 좋아해요.",
+        "avatar": "photo-1507003211169-0a1dd7228f2d"
+      },
+      {
+        "name": "이수진",
+        "role": "아파트 관리사무소장",
+        "rating": 5,
+        "quote": "에어컨 내부 곰팡이 문제로 고민이 많았는데 동행환경이 깔끔하게 해결해 주셨습니다. 주민들 반응이 매우 좋습니다.",
+        "avatar": "photo-1438761681033-6461ffad8d80"
+      }
+    ]
+  },
+  "pricing": {
+    "sectionTitle": "PRICING",
+    "heading": "투명한 요금,\n숨겨진 비용 없음",
+    "plans": [
+      {
+        "name": "베이직",
+        "nameEn": "Basic",
+        "price": "89,000",
+        "unit": "원 / 회",
+        "desc": "정기적인 홈 케어를 위한 기본 패키지",
+        "features": ["침실 3개까지", "주방 · 욕실 청소", "먼지 제거 · 청소기", "표면 소독"],
+        "cta": "지금 예약하기",
+        "highlight": false
+      },
+      {
+        "name": "프리미엄",
+        "nameEn": "Premium",
+        "price": "149,000",
+        "unit": "원 / 회",
+        "desc": "가정 전체를 완벽하게 관리하는 인기 패키지",
+        "features": ["침실 5개까지", "주방 심층 청소", "가전 내부 청소", "줄눈 · 타일 세정", "창문 내부 청소", "친환경 인증 제품"],
+        "cta": "지금 예약하기",
+        "highlight": true
+      },
+      {
+        "name": "에스테이트",
+        "nameEn": "Estate",
+        "price": "맞춤",
+        "unit": "견적 문의",
+        "desc": "대형 주택 및 상업 공간을 위한 맞춤 서비스",
+        "features": ["공간 제한 없음", "전담 청소팀", "우선 일정 배정", "전담 매니저", "정기 리포트", "상업용 장비 사용"],
+        "cta": "견적 문의",
+        "highlight": false
+      }
+    ]
+  },
+  "faq": {
+    "sectionTitle": "FAQ",
+    "heading": "자주 묻는 질문",
+    "items": [
+      { "question": "청소 중 집에 있어야 하나요?", "answer": "꼭 계실 필요는 없습니다. 열쇠나 비밀번호를 제공해 주시면 전문가가 방문하여 청소를 진행합니다. 청소 중 모든 공간과 물품은 보험으로 보호됩니다." },
+      { "question": "어떤 청소 용품을 사용하나요?", "answer": "어린이와 반려동물에게도 안전한 친환경 인증 제품만을 사용합니다. 알레르기가 있으시면 미리 말씀해 주세요." },
+      { "question": "예약 변경 또는 취소는 어떻게 하나요?", "answer": "예약 24시간 전까지 온라인 또는 전화로 무료 변경·취소가 가능합니다." },
+      { "question": "만족하지 못하면 어떻게 되나요?", "answer": "청소 후 불만족스러운 부분이 있다면 24시간 이내 무상으로 재청소해 드립니다. 이것이 동행환경의 약속입니다." }
+    ]
+  },
+  "cta": {
+    "sectionTitle": "GET STARTED",
+    "heading": "지금 바로\n첫 청소를 시작하세요.",
+    "description": "계약 없이 1회성 서비스도 가능합니다.\n첫 청소에는 만족 보장제가 적용됩니다.",
+    "formTitle": "무료 견적 받기",
+    "formSuccessTitle": "견적 요청이 접수되었습니다!",
+    "formSuccessDesc": "빠른 시일 내에 연락드리겠습니다.",
+    "formPrivacy": "개인정보는 견적 안내 목적으로만 사용됩니다.",
+    "serviceOptions": ["후드청소", "특수청소", "에어컨청소", "학교 청소"],
+    "backgroundImage": "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=1600&h=700&fit=crop&auto=format"
+  },
+  "footer": {
+    "serviceLinks": ["후드청소", "특수청소", "에어컨청소", "학교 청소", "정기 관리"],
+    "companyLinks": ["동행환경 소개", "청소 전문가", "채용 안내", "언론 보도", "블로그"],
+    "supportLinks": ["서비스 예약", "예약 관리", "자주 묻는 질문", "1:1 문의", "만족 보장제"],
+    "legalLinks": ["개인정보처리방침", "이용약관", "쿠키 설정"]
+  }
+}
